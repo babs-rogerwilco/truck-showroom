@@ -1,0 +1,21 @@
+uuid: b210c27e-3079-4ac4-baab-9b2fc50a7747
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cab_type
+    - node.type.truck
+  module:
+    - options
+id: node.truck.field_cab_type
+field_name: field_cab_type
+entity_type: node
+bundle: truck
+label: 'Cab type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,153 @@
+uuid: 866e64cf-4b35-4e41-aed3-4d5da44062f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.truck.field_cab_type
+    - field.field.node.truck.field_emission_standard
+    - field.field.node.truck.field_fuel_type
+    - field.field.node.truck.field_gvm
+    - field.field.node.truck.field_hero_image
+    - field.field.node.truck.field_overview
+    - field.field.node.truck.field_payload
+    - field.field.node.truck.field_power
+    - field.field.node.truck.field_price
+    - field.field.node.truck.field_range
+    - field.field.node.truck.field_seo_analysis
+    - field.field.node.truck.field_seo_description
+    - field.field.node.truck.field_seo_image
+    - field.field.node.truck.field_seo_title
+    - field.field.node.truck.field_torque
+    - field.field.node.truck.field_transmission
+    - field.field.node.truck.field_wheelbase
+    - node.type.truck
+  module:
+    - options
+    - text
+    - user
+id: node.truck.default
+targetEntityType: node
+bundle: truck
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_cab_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 113
+    region: content
+  field_emission_standard:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_fuel_type:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_gvm:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_hero_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_overview:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_payload:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_power:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_price:
+    type: number_decimal
+    label: above
+    settings:
+      thousand_separator: ''
+      decimal_separator: .
+      scale: 2
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_range:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_torque:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_transmission:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_wheelbase:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 112
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_seo_analysis: true
+  field_seo_description: true
+  field_seo_image: true
+  field_seo_title: true

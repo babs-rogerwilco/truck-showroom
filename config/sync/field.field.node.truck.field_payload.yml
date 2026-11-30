@@ -1,0 +1,23 @@
+uuid: 53571ee9-f2bb-4f63-b23a-a05ec45df524
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_payload
+    - node.type.truck
+id: node.truck.field_payload
+field_name: field_payload
+entity_type: node
+bundle: truck
+label: Payload
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ' kg'
+field_type: integer

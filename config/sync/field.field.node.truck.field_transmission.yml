@@ -1,0 +1,21 @@
+uuid: eae81dc4-d2d5-43be-b8e0-9ec2b1e183af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_transmission
+    - node.type.truck
+  module:
+    - options
+id: node.truck.field_transmission
+field_name: field_transmission
+entity_type: node
+bundle: truck
+label: Transmission
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

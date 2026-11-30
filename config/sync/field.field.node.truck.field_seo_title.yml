@@ -1,0 +1,19 @@
+uuid: c8f873db-6b10-4947-9883-7145f31ad7c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_seo_title
+    - node.type.truck
+id: node.truck.field_seo_title
+field_name: field_seo_title
+entity_type: node
+bundle: truck
+label: 'SEO title'
+description: 'Use this field to overwrite the default HTML page title for SEO.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

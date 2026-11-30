@@ -1,0 +1,21 @@
+uuid: d0338be3-4add-4445-a451-6be380b8ffde
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_seo_analysis
+    - node.type.truck
+  module:
+    - yoast_seo
+id: node.truck.field_seo_analysis
+field_name: field_seo_analysis
+entity_type: node
+bundle: truck
+label: 'SEO analysis'
+description: 'Pick the main keyword this page is about.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: yoast_seo

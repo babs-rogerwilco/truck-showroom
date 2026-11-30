@@ -1,0 +1,23 @@
+uuid: c68bb776-e55f-4de2-a09a-6552f84edbba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_price
+    - node.type.truck
+id: node.truck.field_price
+field_name: field_price
+entity_type: node
+bundle: truck
+label: Price
+description: 'Recommended retail price in Rand, incl. VAT. Leave empty for "Price on application".'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: 'R '
+  suffix: ''
+field_type: decimal

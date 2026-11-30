@@ -1,0 +1,20 @@
+uuid: 8c3bcb36-e048-4b75-b7d0-4fc92b50ccac
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_gvm
+field_name: field_gvm
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,23 @@
+uuid: 66474a8c-335b-48d2-9da9-1fd50b269598
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_power
+    - node.type.truck
+id: node.truck.field_power
+field_name: field_power
+entity_type: node
+bundle: truck
+label: Power
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ' kW'
+field_type: integer

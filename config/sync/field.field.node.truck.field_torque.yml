@@ -1,0 +1,23 @@
+uuid: 1dfae5c4-b47a-4ee9-806a-56d09ad3913c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_torque
+    - node.type.truck
+id: node.truck.field_torque
+field_name: field_torque
+entity_type: node
+bundle: truck
+label: Torque
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ' Nm'
+field_type: integer

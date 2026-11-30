@@ -1,0 +1,29 @@
+uuid: ae8dc93b-5d7d-49d2-b3cc-b49c1bf3bdb5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_range
+    - node.type.truck
+    - taxonomy.vocabulary.vehicle_range
+id: node.truck.field_range
+field_name: field_range
+entity_type: node
+bundle: truck
+label: Range
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      vehicle_range: vehicle_range
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

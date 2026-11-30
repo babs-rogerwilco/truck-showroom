@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - node.type.page
+    - node.type.truck
   module:
     - content_moderation
 _core:
@@ -54,4 +55,5 @@ type_settings:
   entity_types:
     node:
       - page
+      - truck
   default_moderation_state: draft

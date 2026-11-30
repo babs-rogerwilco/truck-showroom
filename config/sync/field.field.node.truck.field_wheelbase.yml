@@ -1,0 +1,21 @@
+uuid: d70a23ed-975a-4161-99b4-e5341249e8a4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_wheelbase
+    - node.type.truck
+  module:
+    - options
+id: node.truck.field_wheelbase
+field_name: field_wheelbase
+entity_type: node
+bundle: truck
+label: Wheelbase
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

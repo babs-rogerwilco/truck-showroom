@@ -1,0 +1,23 @@
+uuid: 595e4ec9-b84f-4ba9-95d3-91dbd1ff7d2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gvm
+    - node.type.truck
+id: node.truck.field_gvm
+field_name: field_gvm
+entity_type: node
+bundle: truck
+label: GVM
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: kg
+field_type: integer

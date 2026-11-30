@@ -1,0 +1,21 @@
+uuid: a2a80ede-f064-4447-a376-ee8099088510
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_emission_standard
+    - node.type.truck
+  module:
+    - options
+id: node.truck.field_emission_standard
+field_name: field_emission_standard
+entity_type: node
+bundle: truck
+label: 'Emission standard'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

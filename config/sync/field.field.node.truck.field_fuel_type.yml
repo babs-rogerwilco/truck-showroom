@@ -1,0 +1,21 @@
+uuid: 8210be83-4885-4557-a2b7-21f22d9d0dc3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fuel_type
+    - node.type.truck
+  module:
+    - options
+id: node.truck.field_fuel_type
+field_name: field_fuel_type
+entity_type: node
+bundle: truck
+label: 'Fuel type'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

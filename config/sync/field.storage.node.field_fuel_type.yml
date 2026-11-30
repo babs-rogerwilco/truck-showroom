@@ -1,0 +1,27 @@
+uuid: f4598d4b-490f-493b-8fb0-2d1c065c91ba
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_fuel_type
+field_name: field_fuel_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: diesel
+      label: Diesel
+    -
+      value: electric
+      label: Electric
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

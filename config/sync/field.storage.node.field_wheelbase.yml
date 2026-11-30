@@ -1,0 +1,30 @@
+uuid: 5c560d0b-b024-441b-849a-fa30cba22e3b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_wheelbase
+field_name: field_wheelbase
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: swb
+      label: SWB
+    -
+      value: mwb
+      label: MWB
+    -
+      value: lwb
+      label: LWB
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
