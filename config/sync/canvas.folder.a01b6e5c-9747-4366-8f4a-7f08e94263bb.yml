@@ -1,0 +1,11 @@
+uuid: a01b6e5c-9747-4366-8f4a-7f08e94263bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.dashboard_placeholder
+name: Block
+configEntityTypeId: component
+weight: 0
+items:
+  - block.dashboard_placeholder

@@ -1,0 +1,11 @@
+uuid: df3c20d6-5a9b-496c-9f6b-a364e1958aae
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.views_block.recent_pages-block_recent_pages
+name: 'Lists (Views)'
+configEntityTypeId: component
+weight: 0
+items:
+  - block.views_block.recent_pages-block_recent_pages

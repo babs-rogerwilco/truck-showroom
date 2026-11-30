@@ -1,0 +1,10 @@
+uuid: 45220337-b9e6-43a4-aefc-15a02b1e45f8
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: DdVZR131nyy6OVL9mBguPmzKgAzSs-6NjqEdbkF55NI
+id: external_content
+label: 'Embedded external content'
+description: ''
+weight: 6

@@ -1,0 +1,12 @@
+uuid: c58ce8ed-96a8-425e-848a-a5a3fe4fc122
+langcode: en
+status: true
+dependencies:
+  module:
+    - canvas
+    - trash
+id: canvas_page_restore_action
+label: 'Restore page from trash'
+type: canvas_page
+plugin: 'entity:restore_action:canvas_page'
+configuration: {  }

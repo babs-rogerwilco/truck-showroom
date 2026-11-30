@@ -1,0 +1,11 @@
+uuid: 4f512d03-7bfe-4693-acca-f14defac2657
+langcode: en
+status: true
+dependencies:
+  module:
+    - easy_email
+id: easy_email_type.token
+label: Token
+description: null
+targetEntityType: easy_email_type
+cache: true

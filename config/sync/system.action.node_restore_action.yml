@@ -1,0 +1,12 @@
+uuid: d139c485-aef8-4f98-b95a-506f27a1a0b5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - trash
+id: node_restore_action
+label: 'Restore content item from trash'
+type: node
+plugin: 'entity:restore_action:node'
+configuration: {  }

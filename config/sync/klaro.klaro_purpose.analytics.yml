@@ -1,0 +1,10 @@
+uuid: 08c4b9aa-2dde-4c05-97d4-557504aef7a8
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: DaAAmHlWMVahC2MmhRKQN8Lun9hBPT6LR6PCjkCEikI
+id: analytics
+label: Analytics
+description: ''
+weight: 1
