@@ -22,6 +22,7 @@ dependencies:
     - field.field.node.truck.field_wheelbase
     - node.type.truck
   module:
+    - media
     - options
     - text
     - user
@@ -33,118 +34,120 @@ content:
   content_moderation_control:
     settings: {  }
     third_party_settings: {  }
-    weight: -20
+    weight: 8
     region: content
   field_cab_type:
     type: list_default
-    label: above
+    label: inline
     settings: {  }
     third_party_settings: {  }
-    weight: 113
+    weight: 13
     region: content
   field_emission_standard:
     type: list_default
-    label: above
+    label: inline
     settings: {  }
     third_party_settings: {  }
-    weight: 111
+    weight: 11
     region: content
   field_fuel_type:
     type: list_default
-    label: above
+    label: inline
     settings: {  }
     third_party_settings: {  }
-    weight: 104
+    weight: 9
     region: content
   field_gvm:
     type: number_integer
-    label: above
+    label: inline
     settings:
-      thousand_separator: ''
+      thousand_separator: ','
       prefix_suffix: true
     third_party_settings: {  }
-    weight: 107
+    weight: 5
     region: content
   field_hero_image:
-    type: entity_reference_entity_view
-    label: above
+    type: media_thumbnail
+    label: hidden
     settings:
-      view_mode: default
-      link: false
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: eager
     third_party_settings: {  }
-    weight: 102
+    weight: 0
     region: content
   field_overview:
     type: text_default
-    label: above
+    label: hidden
     settings: {  }
     third_party_settings: {  }
-    weight: 105
+    weight: 3
     region: content
   field_payload:
     type: number_integer
-    label: above
+    label: inline
     settings:
-      thousand_separator: ''
+      thousand_separator: ','
       prefix_suffix: true
     third_party_settings: {  }
-    weight: 106
+    weight: 4
     region: content
   field_power:
     type: number_integer
-    label: above
+    label: inline
     settings:
-      thousand_separator: ''
+      thousand_separator: ','
       prefix_suffix: true
     third_party_settings: {  }
-    weight: 108
+    weight: 6
     region: content
   field_price:
     type: number_decimal
-    label: above
+    label: inline
     settings:
-      thousand_separator: ''
+      thousand_separator: ','
       decimal_separator: .
       scale: 2
       prefix_suffix: true
     third_party_settings: {  }
-    weight: 103
+    weight: 2
     region: content
   field_range:
     type: entity_reference_label
-    label: above
+    label: hidden
     settings:
-      link: true
+      link: false
     third_party_settings: {  }
-    weight: 101
+    weight: 1
     region: content
   field_torque:
     type: number_integer
-    label: above
+    label: inline
     settings:
-      thousand_separator: ''
+      thousand_separator: ','
       prefix_suffix: true
     third_party_settings: {  }
-    weight: 109
+    weight: 7
     region: content
   field_transmission:
     type: list_default
-    label: above
+    label: inline
     settings: {  }
     third_party_settings: {  }
-    weight: 110
+    weight: 10
     region: content
   field_wheelbase:
     type: list_default
-    label: above
+    label: inline
     settings: {  }
     third_party_settings: {  }
-    weight: 112
+    weight: 12
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 14
     region: content
 hidden:
   field_seo_analysis: true
